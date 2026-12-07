@@ -1,0 +1,21 @@
+{
+  "raw_impression_rows": 657000,
+  "dma_day_feature_rows": 6402,
+  "etl_sql_seconds": 0.115,
+  "etl_total_seconds": 0.173,
+  "forecast_cv_seconds": 24.35,
+  "total_pipeline_seconds": 27.92,
+  "best_model": "LightGBM",
+  "baseline_mape_pct": 2.407,
+  "best_model_mape_pct": 1.474,
+  "mape_reduction_vs_baseline_pct": 38.77,
+  "best_model_rmse": 5879.63,
+  "best_model_r2": 0.9926,
+  "top_attributed_channel": "ctv_streaming",
+  "top_channel_share_pct": 38.8,
+  "plots": [
+    "reports/figures/forecast_comparison.png",
+    "reports/figures/shap_feature_importance.png",
+    "reports/figures/channel_roi_attribution.png"
+  ]
+}

@@ -1,0 +1,6 @@
+channel,attribution_share_pct,mean_abs_shap_reach,total_spend_usd,est_incremental_reach,cost_per_1k_incremental_reach_usd,estimated_roas
+ctv_streaming,38.8,2872.45,20317542.2,11770806.1,1726.1,0.49
+paid_social,22.06,1633.16,9427082.5,10264574.4,918.41,0.93
+linear_tv,20.4,1510.61,24753488.6,8476829.8,2920.14,0.29
+paid_search,14.99,1109.77,7663164.45,6445813.3,1188.86,0.71
+display,3.75,277.79,6778851.1,2272193.9,2983.39,0.28
