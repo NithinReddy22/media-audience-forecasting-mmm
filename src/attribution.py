@@ -167,7 +167,7 @@ def save_diagnostic_plots(
     ordered = metrics_df.sort_values("mape_pct", ascending=True)
     sns.barplot(data=ordered, x="mape_pct", y="model", hue="model", palette="Blues_r", legend=False, ax=axes[1])
     axes[1].set_title("Walk-Forward CV Mean Absolute Percentage Error (MAPE %)")
-    axes[1].set_xlabel("MAPE (%) — Lower is Better")
+    axes[1].set_xlabel("MAPE (%) (Lower is Better)")
     axes[1].set_ylabel("")
     for i, val in enumerate(ordered["mape_pct"]):
         axes[1].text(val + 0.1, i, f"{val:.2f}%", va="center", fontsize=9)
@@ -182,7 +182,7 @@ def save_diagnostic_plots(
     fig, ax = plt.subplots(figsize=(9, 5.5))
     top_shap = attribution.shap_importance_df.head(12).iloc[::-1]
     ax.barh(top_shap["feature"], top_shap["mean_abs_shap"], color="#0EA5E9")
-    ax.set_title("LightGBM Audience Model — Top 12 Drivers (Mean |SHAP| Reach Impact)")
+    ax.set_title("LightGBM Audience Model: Top 12 Drivers (Mean |SHAP| Reach Impact)")
     ax.set_xlabel("Mean |SHAP Value| (Audience Reach Persons)")
     fig.tight_layout()
     p2 = out / "shap_feature_importance.png"

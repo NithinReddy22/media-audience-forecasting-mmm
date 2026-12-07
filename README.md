@@ -1,8 +1,8 @@
 # Cross-Platform Media Audience Forecasting & Attribution Engine (MMM)
 
-An end-to-end **Audience Forecasting & Media Mix Modeling (MMM)** pipeline built with **DuckDB SQL**, **Python**, **LightGBM**, **XGBoost**, **SARIMAX**, **Fourier Additive GAM**, and **TreeSHAP**—modeling TV/CTV/Digital viewership dynamics, demographic panel weighting, geometric adstock carryover, Hill diminishing-returns saturation, and channel-level ROI attribution.
+An end-to-end **Audience Forecasting & Media Mix Modeling (MMM)** pipeline built with **DuckDB SQL**, **Python**, **LightGBM**, **XGBoost**, **SARIMAX**, **Fourier Additive GAM**, and **TreeSHAP**. It models TV/CTV/Digital viewership dynamics, demographic panel weighting, geometric adstock carryover, Hill diminishing-returns saturation, and channel-level ROI attribution.
 
-> **Why Synthetic Data?** A controlled data-generating process (with known geometric adstock decay $\theta$, Hill saturation parameters $\alpha, \gamma$, and demographic panel weights) was intentionally used so we can mathematically verify parameter recovery, strict walk-forward leakage immunity, and channel attribution fidelity against known ground truth—eliminating unobserved confounding during engine validation.
+> **Why Synthetic Data?** Using a controlled data-generating process (with known geometric adstock decay $\theta$, Hill saturation parameters $\alpha, \gamma$, and demographic panel weights) lets us mathematically verify parameter recovery, walk-forward leakage immunity, and channel attribution fidelity against known ground truth without unobserved confounding.
 
 ![Walk-Forward Forecast Comparison](reports/figures/forecast_comparison.png)
 ![Channel Attribution & ROAS](reports/figures/channel_roi_attribution.png)
