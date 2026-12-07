@@ -2,6 +2,12 @@
 
 An end-to-end **Audience Forecasting & Media Mix Modeling (MMM)** pipeline built with **DuckDB SQL**, **Python**, **LightGBM**, **XGBoost**, **SARIMAX**, **Fourier Additive GAM**, and **TreeSHAP**—modeling TV/CTV/Digital viewership dynamics, demographic panel weighting, geometric adstock carryover, Hill diminishing-returns saturation, and channel-level ROI attribution.
 
+> **Why Synthetic Data?** A controlled data-generating process (with known geometric adstock decay $\theta$, Hill saturation parameters $\alpha, \gamma$, and demographic panel weights) was intentionally used so we can mathematically verify parameter recovery, strict walk-forward leakage immunity, and channel attribution fidelity against known ground truth—eliminating unobserved confounding during engine validation.
+
+![Walk-Forward Forecast Comparison](reports/figures/forecast_comparison.png)
+![Channel Attribution & ROAS](reports/figures/channel_roi_attribution.png)
+![SHAP Feature Importance](reports/figures/shap_feature_importance.png)
+
 ---
 
 ## Key Measured Results & Resume Metrics
@@ -43,14 +49,6 @@ An end-to-end **Audience Forecasting & Media Mix Modeling (MMM)** pipeline built
 | `linear_tv` | 20.40% | 1,510.61 | $2,920.14 | 0.29x |
 | `paid_search` | 14.99% | 1,109.77 | $1,188.86 | 0.71x |
 | `display` | 3.75% | 277.79 | $2,983.39 | 0.28x |
-
----
-
-## Visual Diagnostics
-
-![Walk-Forward Forecast Comparison](reports/figures/forecast_comparison.png)
-![SHAP Feature Importance](reports/figures/shap_feature_importance.png)
-![Channel Attribution & ROAS](reports/figures/channel_roi_attribution.png)
 
 ---
 
